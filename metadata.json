@@ -1,0 +1,7 @@
+{
+  "name": "ECHO - AI Voice to English Notes",
+  "description": "Transform your speech into structured English notes with ECHO. Supports Tamil and English voice inputs with real-time AI translation and card management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
